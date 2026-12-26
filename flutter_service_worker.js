@@ -6,12 +6,12 @@ const CACHE_NAME = 'flutter-app-cache';
 const RESOURCES = {"index.html": "2e718c31c5a0bec4d8c6ecad83716fdb",
 "/": "2e718c31c5a0bec4d8c6ecad83716fdb",
 "manifest.json": "22e5a7a69feded8050e13829f15cf610",
-"version.json": "317c44064986b042aed18cffb9e9868d",
+"version.json": "7442c5f5c8c13b3c856da470c1ca604e",
 "flutter.js": "888483df48293866f9f41d3d9274a779",
 "sqlite3.wasm": "2e9fc1ccbb9d15199fccf405b0ceee53",
 "assets/AssetManifest.bin": "a53491ba33870e68dce7c820b0867cda",
-"assets/fonts/MaterialIcons-Regular.otf": "a0178ac3efbf8c235f642b6f76fb7151",
-"assets/NOTICES": "8637c59316755dc55ea7d7d398e5b9cd",
+"assets/fonts/MaterialIcons-Regular.otf": "42cafd40ac95eb5fac8d6bc3edc4e3e3",
+"assets/NOTICES": "7206eac5b1a6129fd391b2f234d3f8d5",
 "assets/AssetManifest.bin.json": "bb5daa477ab092a8c1a34a960dc05d3a",
 "assets/shaders/ink_sparkle.frag": "ecc85a2e95f5e9f53123dcaf8cb9b6ce",
 "assets/packages/flutter_map/lib/assets/flutter_map_logo.png": "208d63cc917af9713fc9572bd5c09362",
@@ -35,9 +35,9 @@ const RESOURCES = {"index.html": "2e718c31c5a0bec4d8c6ecad83716fdb",
 "canvaskit/skwasm_heavy.wasm": "8034ad26ba2485dab2fd49bdd786837b",
 "canvaskit/canvaskit.wasm": "07b9f5853202304d3b0749d9306573cc",
 "favicon.png": "5dcef449791fa27946b3d35ad8803796",
-"flutter_bootstrap.js": "a2117dcad7f2414f567eead81e605a85",
+"flutter_bootstrap.js": "f43d8c452ae3cab0c889c1bf17e0d751",
 "drift_worker.js": "3a57681b52f6c68292ac63ab80a99eaa",
-"main.dart.js": "96c44bc25acfc4b13e24cbd84f4578b8"};
+"main.dart.js": "83a4d5a9ae1a4f69045cfe2e9a450986"};
 // The application shell files that are downloaded before a service worker can
 // start.
 const CORE = ["main.dart.js",
